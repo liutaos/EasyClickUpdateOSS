@@ -92,6 +92,6 @@ cargo build --release
 
 ## 版权与许可
 
-Copyright © 2026 钧界编程工作室。保留所有权利。
+Copyright © 2026 钧界编程工作室。
 
 本项目依据 [Apache License 2.0](LICENSE) 授权使用；`vendor/` 下第三方补丁保留其各自原有版权与许可声明。
