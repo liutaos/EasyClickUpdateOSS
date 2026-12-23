@@ -1,0 +1,10 @@
+/target
+
+# 本机凭证与应用数据，禁止入库
+apps.db
+config.json
+ui.json
+
+# 本地打包产物
+*.exe
+*.zip
