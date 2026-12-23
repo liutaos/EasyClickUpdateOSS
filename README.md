@@ -89,3 +89,9 @@ cargo build --release
 ## 使用文档
 
 详细字段说明、操作步骤与常见问题见同目录 [USAGE.html](USAGE.html)。
+
+## 版权与许可
+
+Copyright © 2026 钧界编程工作室。保留所有权利。
+
+本项目依据 [Apache License 2.0](LICENSE) 授权使用；`vendor/` 下第三方补丁保留其各自原有版权与许可声明。
